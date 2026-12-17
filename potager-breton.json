@@ -950,7 +950,7 @@
  "plantesPerso": [],
  "graines": [],
  "courses": [],
- "modifieLe": "2026-12-06T21:45:36.507Z",
+ "modifieLe": "2026-12-17T20:05:08.313Z",
  "envies": [],
  "hivernage": {
   "2026": {
@@ -967,13 +967,9 @@
   }
  },
  "coachVus": {
-  "🟠|À surveiller : rouille du poireau et de l'ail sur poireau, ail et oignon": "2026-12-10",
-  "🌵|Artichaut (pérenne) : le geste du mois": "2026-12-15",
-  "🎋|Asperge (pérenne) : le geste du mois": "2026-12-15",
-  "🍇|Cassis (pérenne) : le geste du mois": "2026-12-15",
-  "🤝|Menthe et Persil sont voisins dans « Bande médiane (6 m) »": "2026-12-15",
   "🌼|Une touche de couleur ce mois-ci": "2026-12-17",
-  "💡|Astuce du jour : Romarin": "2026-12-06"
+  "💨|Coup de vent aujourd'hui (rafales 63 km/h)": "2026-12-17",
+  "⛈️|Forte pluie annoncée demain": "2026-12-17"
  },
  "prochaineSaison": {
   "2027": {
